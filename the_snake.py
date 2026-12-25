@@ -1,5 +1,4 @@
 from random import choice, randint
-
 import pygame
 
 
@@ -203,14 +202,13 @@ class Mushroom(GameObject):
     def __get_dots(self) -> list[tuple[int, int]]:
         """Получить позиции крапинок мухомора."""
         pos = (GRID_SIZE - self.dots_size) // 2
-        dots = [
+        return [
             (pos, pos),
             (0, 0),
             (0, GRID_SIZE - self.dots_size),
             (GRID_SIZE - self.dots_size, 0),
             (GRID_SIZE - self.dots_size, GRID_SIZE - self.dots_size)
         ]
-        return dots
 
 
 def handle_keys(snake: Snake) -> None:
